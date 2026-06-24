@@ -1,0 +1,6 @@
+{
+  "name": "Social Media Monster Quiz",
+  "description": "An interactive, playful pathway quiz to discover your ethical decision-making style (Care, Justice, Critique, or Profession) in the face of the Social Media Monster.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
